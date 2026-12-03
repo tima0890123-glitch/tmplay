@@ -1,26 +1,30 @@
-
 # TMPlay
 
-TMPlay is a native iOS player for audio files you choose on your device. It keeps songs, playlists, artwork, and playback controls together in one library.
+TMPlay is a music player for audio files you choose on your device.
 
-## Features
+## Android compatibility — v1.1.0
 
-- Import MP3 and other supported audio files from the Files picker.
-- Play full tracks from your imported files.
-- Create playlists and organize your library.
-- Drag songs to reorder them in the library and playlists.
-- Show artwork embedded in a music file; when it is missing, look up artwork by song title and artist when available.
-- Show song details and artwork in the app and Apple's native Now Playing controls.
+TMPlay now has an Android-compatible build.
 
-This version plays music you add to TMPlay. It does not import Spotify or YouTube playlists or download music.
+- Import MP3 and other supported audio files with Android's file picker.
+- Play full imported tracks.
+- Reorder songs by dragging them.
+- Use embedded song artwork, with artwork lookup by song title and artist when it is missing.
+- Designed for Android 8.0 and later.
 
-## Download
+[Download TMPlay for Android (APK)](https://raw.githubusercontent.com/tima0890123-glitch/tmplay/main/downloads/TMPlay-Android-v1.1.0.apk)
 
-[Download TMPlay 1.0.0 IPA](https://github.com/tima0890123-glitch/tmplay/releases/download/v1.0.0/TMPlay.ipa)
+This is a debug-signed APK, not a Play Store release. Android may ask you to allow installation from the app you used to download it.
 
-Installing an IPA may require signing and device provisioning. If it cannot be installed on your device, open the Xcode project below and build it with your own signing team.
+## iOS
 
-## Build from source
+The iOS app imports audio files from Files, plays full tracks, organizes songs and playlists, and shows artwork in the app and Apple's native Now Playing controls.
+
+[Download TMPlay 1.0.0 for iOS (IPA)](https://github.com/tima0890123-glitch/tmplay/releases/download/v1.0.0/TMPlay.ipa)
+
+Installing an IPA may require signing and device provisioning. You can also build from the Xcode project below with your own signing team.
+
+## Build the iOS app from source
 
 Open `Untitled Project.xcodeproj` in Xcode and choose the `MyApp` scheme. The project targets iOS 18 and later.
 
@@ -34,6 +38,8 @@ xcodebuild -project "Untitled Project.xcodeproj" \
   -destination 'generic/platform=iOS Simulator' \
   CODE_SIGNING_ALLOWED=NO build
 ```
+
+This version plays music you add to TMPlay. It does not import Spotify or YouTube playlists or download music.
 
 ## Copyright
 
