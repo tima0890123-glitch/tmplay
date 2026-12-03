@@ -1,0 +1,25 @@
+# Xcode local state and build output
+.DS_Store
+DerivedData/
+build/
+*.xcuserstate
+**/xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.hmap
+
+# Signing material and local configuration
+*.mobileprovision
+*.provisionprofile
+*.p12
+.env
+.env.*
+!.env.example
+
+# Compiled Apple platform products
+*.app/
+*.appex/
+*.ipa
+*.dSYM/
+*.dSYM.zip
